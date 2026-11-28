@@ -7,13 +7,13 @@
 - 设定暂无  
 - 相关设定图集如下(版本v1-draft草稿版)  
 服装样式1:  
-![服装样1](ACG-Mascot\LIUQING\v1\draft\Uniform1-bg.jpg)  
+![服装样1](ACG-Mascot/LIUQING/v1/draft/Uniform1-bg.jpg)  
 服装样式2: 
-![服装样2](ACG-Mascot\LIUQING\v1\draft\Uniform2-bg.jpg)
+![服装样2](ACG-Mascot/LIUQING/v1/draft/Uniform2-bg.jpg)
 服装样式3: 
-![服装样3](ACG-Mascot\LIUQING\v1\draft\Uniform3-bg.jpg)
+![服装样3](ACG-Mascot/LIUQING/v1/draft/Uniform3-bg.jpg)
 服装样式4:  
-![服装样4](ACG-Mascot\LIUQING\v1\draft\Uniform4-bg.jpg)
+![服装样4](ACG-Mascot/LIUQING/v1/draft/Uniform4-bg.jpg)
 
 ## 站郎设定  
 - 姓名: 柳生  
