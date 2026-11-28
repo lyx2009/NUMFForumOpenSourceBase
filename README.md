@@ -20,4 +20,4 @@
 - 年龄: 17岁
 - 设定暂无
 - 相关设定图集如下(版本v1)  
-![校服装](ACG-Mascot\LIUSHENG\v1\SchoolUniform-bg.png)
+![校服装](ACG-Mascot/LIUSHENG/v1/SchoolUniform-bg.png)
