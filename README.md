@@ -16,4 +16,4 @@
 ![校服装设定](ACG-Mascot/LIUSHENG/v1/SchoolUniformDesign.png)
 
 ## 协议
-本项目的所有作品遵循Free Art License 1.3 (FAL 1.3)-自由艺术许可证 1.3, 原作者允一，二创的发布、修改需要经原作者同意
+本项目的所有作品遵循Free Art License 1.3 (FAL 1.3)-自由艺术许可证 1.3, 原作者:允一，二创的发布、修改需要经原作者允一同意
